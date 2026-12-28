@@ -46,6 +46,6 @@ Return a ten-line **trunk**: idea and cause / one reader / existing belief / opp
 
 **4 · Icon.** Derive an original silhouette and repeatable motif rule from the chosen world. Check small and single-color use. Keep wordmark, icon and motifs separate. Skip only by explicit agreement.
 
-**5 · Apply.** Verify approvals for 0–4. Now make the first real surface, then test the hardest secondary use. For web, review mobile and desktop, focus, contrast, readable text and reduced motion where relevant. Use owned or cleared imagery. Capture high-density proofs. Ask for feedback against the brief, not just taste.
+**5 · Apply.** Verify approvals for 0–3 and either the approved icon or an explicitly approved skip for stage 4. Now make the first real surface, then test the hardest secondary use. For web, review mobile and desktop, focus, contrast, readable text and reduced motion where relevant. Use owned or cleared imagery. Capture high-density proofs. Ask for feedback against the brief, not just taste.
 
 **6 · Package and handoff.** Have the designer supply editable masters, separate vector marks, transparent PNGs at 2× and 3×, light/dark variants, color roles, type specs and license links, imagery credits, approved applications and usage examples. Don’t redistribute restricted fonts. Inventory missing items. Ask a fresh maker to reproduce a surface without the chat. Fix gaps before final acceptance.
