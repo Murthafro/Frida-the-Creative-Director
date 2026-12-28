@@ -1,7 +1,7 @@
 # Private project sheet · duplicate outside this kit
 
 - **Brand / date / version:**
-- **Lead / approver / designer / approval location:**
+- **Lead / approver / designer:**
 - **Path / scope / exclusions / deadline:**
 - **First surface / toughest constraint / acceptance test:**
 - **What may be shared and with whom:**
@@ -30,7 +30,11 @@
 - **Numbered options and rationale / recommendation / tradeoff:**
 - **What missed / consecutive misses / revised diagnosis:**
 
-| Date | Stage + version | Decision maker | Pick or revision | Rejected and why | Next owner |
+## Approvals · both paths
+
+Keep this dated log in the client folder by default. Append a row per decision; preserve earlier entries.
+
+| Date | Phase or stage + version | Decision maker | Pick and why | Rejected and why | Next owner + action |
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
 

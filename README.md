@@ -20,7 +20,7 @@ For strategy, try: “Start Path A. Interview me about why customers choose my b
 | A · Strategy interview | The promise, customer or story is unsettled | Direction deck, brief and rollout plan for a designer |
 | B · Visual identity | The strategy is settled and a designer is ready | Approved identity, applications and production handoff |
 
-Use [the project sheet](PROJECT.md) in a separate private workspace per brand. Agree on scope, decision maker and approval location first. Give the chat only material you’re authorized to share. Never commit filled sheets, client references or access details here.
+Use [the project sheet](PROJECT.md) in a separate private workspace per brand. Agree on scope and who decides. By default, record approvals in a dated log in the client folder. Give the chat only material you’re authorized to share. Never commit filled sheets, client references or access details here.
 
 To resume elsewhere, paste Frida and the latest redacted checkpoint into a fresh chat. Say “Restate what’s locked and continue at the first open decision.” For a new team, change the people, constraints and deliverables on the sheet, not the history of the last brand.
 

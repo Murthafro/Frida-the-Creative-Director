@@ -14,6 +14,8 @@ All details below are invented for training. This is not a screened name or fini
 
 **Founder:** Approved. I like the tall letters on station signs.
 
+**Dated log entry for the client folder:** 2026-04-08 · B0 Brief v1 · Founder approved a written pickup time because timing varies by job. No overnight guarantee. Designer to prepare six wordmark studies.
+
 ## Next reply · B 1, round 1
 
 **Build sheet, not a rendered board.** Set “Night Hem” six times in black on white at matched optical size. Keep case, one line and default spacing. Check font rights before production.
@@ -42,4 +44,4 @@ If the promise were unclear, begin at **A · Soil** instead. Here’s a compress
 - **Garden:** Lead with the pickup promise, show a sample ticket, then give directions. Designer test: can a first-time visitor explain how pickup works?
 - **Pollinate:** Counter lead tests the script before the designer releases signs. At reopening, compare repeat pickup questions per ten orders with the previous week. No results claimed.
 
-**Resume checkpoint:** Night Hem · B1 round 1 · founder approved brief v1 in the fictional kickoff; date not supplied. Exact case, per-job times, 58 mm receipt, distance test, no sewing clichés. Six-face proof due from designer; no picks or misses yet.
+**Resume checkpoint:** Night Hem · B1 round 1 · founder approved brief v1 on 2026-04-08. Exact case, per-job times, 58 mm receipt, distance test, no sewing clichés. Six-face proof due from designer; no picks or misses yet.
